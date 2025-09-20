@@ -206,7 +206,3 @@ Contain the commands and dependecies for the server.
 ### 📜server.js
 
 The main file where the server is defined.
-
-## Credits
-
-- [Icon](https://www.flaticon.com/premium-icon/ship_870170) created by [Freepik](https://www.flaticon.com/authors/freepik) - [Flaticon](https://www.flaticon.com/)
